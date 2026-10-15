@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.2.1](https://github.com/runapi-ai/minimax-h3-php/releases/tag/v0.2.1) - 2026-10-15
+
+### Changed
+- Link MiniMax H3 pricing directly to the published model price table.
+
+
 ## [v0.2.0](https://github.com/runapi-ai/minimax-h3-php/releases/tag/v0.2.0) - 2026-09-30
 
 ### Changed

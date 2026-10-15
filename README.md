@@ -87,7 +87,7 @@ or your secret manager; never commit API keys or callback secrets.
 - Model page: https://runapi.ai/models/minimax-h3
 - SDK docs: https://runapi.ai/docs/resources/sdks
 - Product docs: https://runapi.ai/docs/api/minimax-h3/text-to-video
-- Pricing and rate limits: https://runapi.ai/models/minimax-h3
+- Pricing and rate limits: https://runapi.ai/models/minimax-h3#family-pricing
 - Full catalog: https://runapi.ai/models
 - GitHub repository: https://github.com/runapi-ai/minimax-h3-php
 - Multi-language SDK repository: https://github.com/runapi-ai/minimax-h3-sdk
