@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.3.0](https://github.com/runapi-ai/minimax-h3-php/releases/tag/v0.3.0) - 2026-11-30
+
+### Added
+- Add MiniMax H3 text-to-image and image editing with typed image results.
+
+
 ## [v0.2.1](https://github.com/runapi-ai/minimax-h3-php/releases/tag/v0.2.1) - 2026-10-15
 
 ### Changed

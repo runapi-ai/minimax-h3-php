@@ -6,7 +6,9 @@ namespace RunApi\MinimaxH3;
 
 use RunApi\Core\BaseClient;
 use RunApi\Core\ClientOptions;
+use RunApi\MinimaxH3\Resources\EditImage;
 use RunApi\MinimaxH3\Resources\ImageToVideo;
+use RunApi\MinimaxH3\Resources\TextToImage;
 use RunApi\MinimaxH3\Resources\TextToVideo;
 
 /**
@@ -17,6 +19,8 @@ use RunApi\MinimaxH3\Resources\TextToVideo;
  */
 final class MinimaxH3Client extends BaseClient
 {
+    public readonly TextToImage $textToImage;
+    public readonly EditImage $editImage;
     /** Text to video operations for MiniMax H3. */
     public readonly TextToVideo $textToVideo;
     /** Image to video operations for MiniMax H3. */
@@ -26,6 +30,8 @@ final class MinimaxH3Client extends BaseClient
     public function __construct(ClientOptions $options = new ClientOptions())
     {
         parent::__construct($options);
+        $this->textToImage = TextToImage::fromHttp($this->http);
+        $this->editImage = EditImage::fromHttp($this->http);
         $this->textToVideo = TextToVideo::fromHttp($this->http);
         $this->imageToVideo = ImageToVideo::fromHttp($this->http);
     }

@@ -20,6 +20,10 @@ final class Types
      */
     public const IMAGE_TO_VIDEO_MODELS = ['minimax-h3'];
 
+    public const TEXT_TO_IMAGE_MODELS = ['minimax-h3'];
+
+    public const EDIT_IMAGE_MODELS = ['minimax-h3'];
+
     private function __construct()
     {
     }
